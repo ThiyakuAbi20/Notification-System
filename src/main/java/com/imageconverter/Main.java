@@ -7,8 +7,10 @@ public class Main {
 
         Notification n1 = new EmailNotification();
         Notification n2 = new SMSNotification();
+        Notification n3 = new PushNotification();
 
         n1.send("Welcome Abiramy");
         n2.send("Welcome Abiramy");
+        n3.send("Welcome Abiramy");
     }
 }
